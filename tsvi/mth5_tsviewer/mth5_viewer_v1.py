@@ -102,6 +102,7 @@ class Tsvi(template):
         #Define Checkboxes and Buttons
         self.datashade_checkbox = pn.widgets.Checkbox(name="Datashade", value=True)
         self.shared_axes_checkbox = pn.widgets.Checkbox(name="Shared Axes", value=True)
+        self.calibrate_checkbox = pn.widgets.Checkbox(name="Calibrate to Zero", value=True)
 
         self.clear_plots_button = pn.widgets.Button(name="Clear Plots",
                                                     button_type="danger",
@@ -138,6 +139,7 @@ class Tsvi(template):
         self.sidebar.append(self.memory_usage)
         self.sidebar.append(self.datashade_checkbox)
         self.sidebar.append(self.shared_axes_checkbox)
+        self.sidebar.append(self.calibrate_checkbox)
         self.sidebar.append(self.clear_plots_button)
         self.sidebar.append(self.clear_channels_button)
         self.sidebar.append(self.save_notes_input)

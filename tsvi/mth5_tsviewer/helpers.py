@@ -137,6 +137,8 @@ def make_plots(obj):
     # from holoviews.operation.datashader import datashade
     for selected_channel,data in data_dict.items():
         selected_file, station, run, channel = selected_channel.split("/")
+        if obj.calibrate_checkbox.value == True:
+            run.calibrate()
         ylabel = data.type
         if obj.subtract_mean_checkbox.value == True:
             data = data - data.mean()
